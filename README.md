@@ -109,6 +109,30 @@ I’m passionate about continuous learning, clean code, and leveraging technolog
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="50%">
+
+<h3> <a href="https://github.com/Saumya-Singh7/sms-detection">DevTinder</a></h3>
+<hr>
+
+<b>Tech:</b> Html,Css,Tailwind,React,Nodejs,Expressjs,MongoDB 
+
+<ul>
+<li> Developed a MERN stack project that connect developer like tinder</b></li>
+<li> Performed text preprocessing including tokenization, stopword removal, and stemming</li>
+<li> Converted text data into numerical features using <b>TF-IDF Vectorization</b></li>
+<li> Implemented classification algorithms such as <b>Naive Bayes / Logistic Regression</b></li>
+<li> Achieved high accuracy on test data with efficient model performance</li>
+
+</ul>
+
+</td>
+
+
+</tr>
+</table>
+
 
 
 
