@@ -156,6 +156,7 @@ I’m passionate about continuous learning, clean code, and leveraging technolog
 
 </p>
 
+
 ---
 
 <h2 align="center"> Quote</h2>
@@ -163,3 +164,5 @@ I’m passionate about continuous learning, clean code, and leveraging technolog
 <p align="center">
   <i><b>"Consistency and practice turns beginner into developer "</b></i>
 </p>
+
+![Profile views](https://komarev.com/ghpvc/?username=Saumya-Singh7&label=Profile%20views&color=blue&style=flat)
